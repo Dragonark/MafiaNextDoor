@@ -1,0 +1,26 @@
+# Unreal generated folders (rebuilt automatically)
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.idea/
+*.sln
+*.VC.db
+*.opensdf
+*.sdf
+*.suo
+
+# Copied sample project the game does not use (6 GB, kept on disk only)
+Content/GameAnimationSample/
+
+# Per-user / local tool settings
+Content/Developers/
+.mcp.json
+.claude/settings.local.json
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store
