@@ -24,3 +24,6 @@ Content/Developers/
 Thumbs.db
 Desktop.ini
 .DS_Store
+
+# Claude Code skills (local only)
+.claude/skills/
